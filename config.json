@@ -1,0 +1,7 @@
+{
+  "server_ip": "192.168.16.196:5000",
+  "uv_id": "203060261",
+  "password": "91238",
+  "send_interval_seconds": 30,
+  "control_port": 5055
+}
